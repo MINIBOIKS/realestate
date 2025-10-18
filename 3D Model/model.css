@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #e99529;
+    color: white;
+}
+
+.container{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero{
+    width: 50%;
+    height: 100%;
+}
+
+.disc{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+p{
+    width: 75%;
+    text-align: justify;
+}
+
+h2{
+    font-size: 3rem;
+}
+
+@media only screen and (max-width:600px){
+   .container{
+    display: flex;
+    flex-direction: column;
+   }
+
+    .disc{
+        width: 100vw;
+        height: 50vh;
+    }
+
+    .hero{
+        width: 100vw;
+        height: 50vh;
+    }
+}
